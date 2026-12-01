@@ -74,6 +74,33 @@
             color: #38bdf8;
         }
 
+        @media (max-width: 700px) {
+            .navbar {
+                padding: 14px 18px;
+                flex-direction: column;
+                gap: 12px;
+            }
+
+            .nav-links {
+                flex-wrap: wrap;
+                justify-content: center;
+                gap: 12px 16px;
+                font-size: 14px;
+            }
+
+            .hero {
+                padding: 82px 18px;
+            }
+
+            .hero h1 {
+                font-size: 34px;
+            }
+
+            section {
+                padding: 60px 18px;
+            }
+        }
+
         /* HERO */
         .hero {
             background: linear-gradient(135deg, #2563eb, #0f172a);
@@ -199,6 +226,58 @@
             transition: width 1.2s ease;
         }
 
+        /* IT SUPPORT EXPERIENCE */
+        .experience-card {
+            background: white;
+            padding: 24px;
+            border-radius: 12px;
+            box-shadow: 0 10px 20px rgba(0, 0, 0, 0.08);
+            border-left: 4px solid #2563eb;
+        }
+
+        .experience-card h3 {
+            color: #0f172a;
+            margin-bottom: 6px;
+        }
+
+        .experience-meta {
+            color: #64748b;
+            font-size: 14px;
+            margin-bottom: 14px;
+        }
+
+        .experience-card p, .experience-card li {
+            color: #475569;
+            font-size: 14px;
+        }
+
+        .experience-card ul {
+            padding-left: 20px;
+            margin-top: 10px;
+        }
+
+        .skill-list {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 8px;
+            list-style: none;
+        }
+
+        .skill-list li {
+            background: #e0f2fe;
+            color: #0369a1;
+            font-size: 13px;
+            padding: 6px 11px;
+            border-radius: 999px;
+        }
+
+        .section-intro {
+            text-align: center;
+            color: #64748b;
+            margin: -16px auto 28px;
+            max-width: 720px;
+        }
+
         /* PROJECT CARDS */
         .project-card {
             background: white;
@@ -316,6 +395,7 @@
 
         <ul class="nav-links">
             <li><a href="#about">About</a></li>
+            <li><a href="#it-support">IT Support</a></li>
             <li><a href="#skills">Skills</a></li>
             <li><a href="#projects">Projects</a></li>
             <li><a href="#contact">Contact</a></li>
@@ -326,128 +406,135 @@
     <div class="hero">
         <h1>Hi, I'm Delphine</h1>
         <p>I'm a <span class="typed-text" id="typed"></span><span class="cursor"></span></p>
-        <p>I build responsive and user-friendly websites using HTML, CSS & JavaScript</p>
-        <a href="https://github.com/CH589814" target="_blank" class="btn">View My Projects</a>
+        <p>IT graduate with practical experience in end-user support, networking, and troubleshooting.</p>
+        <a href="#it-support" class="btn">Explore My IT Support Experience</a>
     </div>
 
     <!-- ABOUT -->
     <section id="about">
         <h2>About Me</h2>
         <p style="text-align:center;">
-            I am an Information Technology student at the University of Rwanda.
-            I am passionate about web development, backend systems, and building
-            practical digital solutions. I am currently improving my skills to become
-            a full-stack developer.
+            I am an Information Technology graduate from the University of Rwanda.
+            I have hands-on internship experience in IT support and networking at
+            Byumba Level II Teaching Hospital, where I assisted with computer setup,
+            hardware and software troubleshooting, LAN testing, printer and scanner
+            sharing, and user support. I also worked with a student team to develop
+            CASA Legal Hub, a legal case and records management system. I am building
+            my skills in practical IT support while continuing to develop my knowledge
+            of software and digital tools.
         </p>
+    </section>
+
+    <!-- IT SUPPORT EXPERIENCE -->
+    <section id="it-support">
+        <h2>IT Support Experience</h2>
+        <p class="section-intro">Practical support and networking tasks completed during my academic internship.</p>
+        <div class="experience-card">
+            <h3>IT Support &amp; Networking Intern</h3>
+            <div class="experience-meta">Byumba Level II Teaching Hospital, Gicumbi, Rwanda · 24 March – 23 May 2025</div>
+            <p>Supported day-to-day IT activities and assisted staff with computer, network, and peripheral-device issues.</p>
+            <ul>
+                <li>Tested LAN connectivity in the Outpatient Department (OPD).</li>
+                <li>Installed and configured Windows 11 Pro on HP all-in-one computers.</li>
+                <li>Assisted with hard-drive replacement and basic computer hardware troubleshooting.</li>
+                <li>Made and tested network cables and helped set up a wireless access point.</li>
+                <li>Configured printer and scanner sharing for users.</li>
+                <li>Assisted with antivirus checks, IT inventory, UPS checks, and user support.</li>
+            </ul>
+        </div>
     </section>
 
     <!-- SKILLS -->
     <section id="skills">
-        <h2>Skills</h2>
+        <h2>Technical Skills</h2>
         <div class="grid">
-
             <div class="skill-card">
-                <h3>Frontend</h3>
-                <div class="skill-item">
-                    <div class="skill-label"><i class="devicon-html5-plain colored"></i> HTML</div>
-                    <div class="progress-bar"><div class="progress-fill" data-width="85"></div></div>
-                </div>
-                <div class="skill-item">
-                    <div class="skill-label"><i class="devicon-css3-plain colored"></i> CSS</div>
-                    <div class="progress-bar"><div class="progress-fill" data-width="80"></div></div>
-                </div>
-                <div class="skill-item">
-                    <div class="skill-label"><i class="devicon-javascript-plain colored"></i> JavaScript</div>
-                    <div class="progress-bar"><div class="progress-fill" data-width="60"></div></div>
-                </div>
+                <h3>IT Support &amp; Networking</h3>
+                <ul class="skill-list">
+                    <li>Windows installation</li>
+                    <li>Computer troubleshooting</li>
+                    <li>Hardware basics</li>
+                    <li>LAN &amp; Wi-Fi support</li>
+                    <li>Printer/scanner setup</li>
+                    <li>End-user support</li>
+                    <li>Linux basics</li>
+                </ul>
             </div>
 
             <div class="skill-card">
-                <h3>Backend (Learning)</h3>
-                <div class="skill-item">
-                    <div class="skill-label"><i class="devicon-java-plain colored"></i> Java</div>
-                    <div class="progress-bar"><div class="progress-fill" data-width="55"></div></div>
-                </div>
-                <div class="skill-item">
-                    <div class="skill-label"><i class="devicon-python-plain colored"></i> Python</div>
-                    <div class="progress-bar"><div class="progress-fill" data-width="50"></div></div>
-                </div>
-                <div class="skill-item">
-                    <div class="skill-label"><i class="devicon-django-plain colored"></i> Django</div>
-                    <div class="progress-bar"><div class="progress-fill" data-width="40"></div></div>
-                </div>
+                <h3>Web &amp; Programming</h3>
+                <ul class="skill-list">
+                    <li>HTML</li>
+                    <li>CSS</li>
+                    <li>JavaScript basics</li>
+                    <li>Java</li>
+                    <li>Spring Boot / JPA</li>
+                    <li>Python basics</li>
+                    <li>PostgreSQL</li>
+                </ul>
             </div>
 
             <div class="skill-card">
-                <h3>Tools</h3>
-                <div class="skill-item">
-                    <div class="skill-label"><i class="devicon-git-plain colored"></i> Git</div>
-                    <div class="progress-bar"><div class="progress-fill" data-width="70"></div></div>
-                </div>
-                <div class="skill-item">
-                    <div class="skill-label"><i class="devicon-github-original"></i> GitHub</div>
-                    <div class="progress-bar"><div class="progress-fill" data-width="70"></div></div>
-                </div>
-                <div class="skill-item">
-                    <div class="skill-label"><i class="devicon-spring-plain colored"></i> Spring Boot</div>
-                    <div class="progress-bar"><div class="progress-fill" data-width="35"></div></div>
-                </div>
+                <h3>Tools &amp; Productivity</h3>
+                <ul class="skill-list">
+                    <li>Microsoft Office</li>
+                    <li>Google Workspace</li>
+                    <li>Excel basics</li>
+                    <li>Git &amp; GitHub</li>
+                    <li>Postman</li>
+                    <li>Canva</li>
+                </ul>
             </div>
-
         </div>
     </section>
 
     <!-- PROJECTS -->
     <section id="projects">
-        <h2>Projects</h2>
+        <h2>Projects &amp; Practice</h2>
         <div class="grid">
+
+            <div class="project-card">
+                <div class="project-img">⚖️</div>
+                <div class="project-body">
+                    <h3>CASA Legal Hub Management System</h3>
+                    <p>A university team project designed to support legal case, document, and payment management for a legal services organisation.</p>
+                    <div class="tech-tags">
+                        <span class="tag">Java</span>
+                        <span class="tag">Spring Boot</span>
+                        <span class="tag">PostgreSQL</span>
+                        <span class="tag">HTML/CSS</span>
+                    </div>
+                    <div class="project-links">
+                        <a href="https://github.com/CH589814/CASA_Legal_Hub_management_system" target="_blank" rel="noopener noreferrer" class="btn-code">View Code</a>
+                    </div>
+                </div>
+            </div>
 
             <div class="project-card">
                 <div class="project-img">🌐</div>
                 <div class="project-body">
-                    <h3>Portfolio Website</h3>
-                    <p>Personal responsive portfolio built from scratch using HTML & CSS with smooth animations.</p>
+                    <h3>Personal Portfolio Website</h3>
+                    <p>This responsive website presents my background, technical skills, IT support internship, and project work.</p>
                     <div class="tech-tags">
                         <span class="tag">HTML</span>
                         <span class="tag">CSS</span>
                         <span class="tag">JavaScript</span>
                     </div>
                     <div class="project-links">
-                        <a href="#" class="btn-demo">Live Demo</a>
-                        <a href="https://github.com/CH589814" target="_blank" class="btn-code">View Code</a>
+                        <a href="https://github.com/CH589814/portfolio-website" target="_blank" rel="noopener noreferrer" class="btn-code">View Code</a>
                     </div>
                 </div>
             </div>
 
             <div class="project-card">
-                <div class="project-img">📚</div>
+                <div class="project-img">🛠️</div>
                 <div class="project-body">
-                    <h3>Class Projects</h3>
-                    <p>Programming assignments and exercises from university covering algorithms and data structures.</p>
+                    <h3>IT Support Practice Scenarios</h3>
+                    <p>Practice documentation covering common Windows performance, network connectivity, and printer connection issues. These are learning exercises, not paid client projects.</p>
                     <div class="tech-tags">
-                        <span class="tag">Java</span>
-                        <span class="tag">Python</span>
-                    </div>
-                    <div class="project-links">
-                        <a href="https://github.com/CH589814" target="_blank" class="btn-code">GitHub</a>
-                    </div>
-                </div>
-            </div>
-
-            <div class="project-card">
-                <div class="project-img">🛍️</div>
-                <div class="project-body">
-                    <h3>Handmade E-Commerce Store</h3>
-                    <p>A real e-commerce platform I'm actively building — features product listings, cart, and order management.</p>
-                    <div class="tech-tags">
-                        <span class="tag">Java</span>
-                        <span class="tag">Spring Boot</span>
-                        <span class="tag">HTML</span>
-                        <span class="tag">CSS</span>
-                        <span class="tag">JavaScript</span>
-                    </div>
-                    <div class="project-links">
-                        <a href="https://github.com/CH589814" target="_blank" class="btn-code">View Code</a>
+                        <span class="tag">Troubleshooting</span>
+                        <span class="tag">Documentation</span>
+                        <span class="tag">IT Support</span>
                     </div>
                 </div>
             </div>
@@ -461,7 +548,7 @@
         <div class="contact">
             <p>Email: <a href="mailto:niyomufashadelphine1@gmail.com">niyomufashadelphine1@gmail.com</a></p>
             <p>GitHub: <a href="https://github.com/CH589814" target="_blank">github.com/CH589814</a></p>
-            <p>LinkedIn: <a href="https://www.linkedin.com/in/niyo-adela-01ab3428" target="_blank">Profile</a></p>
+            <p>LinkedIn: <a href="https://www.linkedin.com/in/niyo-adela-01ab34280" target="_blank">Profile</a></p>
         </div>
     </section>
 
@@ -472,7 +559,7 @@
 
     <script>
         // Typing animation
-        const words = ["Aspiring Web Developer", "Frontend Enthusiast", "Full-Stack Learner", "Problem Solver"];
+        const words = ["IT Support & Networking", "Information Technology Graduate", "Technical Support", "Problem Solver"];
         let wordIndex = 0, charIndex = 0, isDeleting = false;
         const typedEl = document.getElementById("typed");
 
